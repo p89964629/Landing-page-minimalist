@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Landing Page Minimalista</title>
+<style>
+  /* Variáveis CSS para cores */
+  :root {
+    --cor-fundo: #f5f7fa;
+    --cor-primaria: #4a90e2;
+    --cor-primaria-hover: #357ABD;
+    --cor-texto: #333333;
+    --cor-texto-claro: #555555;
+    --cor-rodape: #222222;
+    --cor-botao-texto: #ffffff;
+  }
+
+  /* Reset básico */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  header {
+    background: white;
+    padding: 1.2rem 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-weight: bold;
+    font-size: 1.5rem;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+
+  main h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    max-width: 600px;
+    line-height: 1.2;
+  }
+
+  main p {
+    font-size: 1.2rem;
+    color: var(--cor-texto-claro);
+    margin-bottom: 2.5rem;
+    max-width: 450px;
+  }
+
+  main button {
+    background-color: var(--cor-primaria);
+    color: var(--cor-botao-texto);
+    border: none;
+    padding: 0.9rem 2.2rem;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 12px rgba(74,144,226,0.4);
+  }
+
+  main button:hover,
+  main button:focus {
+    background-color: var(--cor-primaria-hover);
+  }
+
+  footer {
+    background-color: var(--cor-rodape);
+    color: white;
+    text-align: center;
+    padding: 1rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  /* Responsividade */
+  @media (max-width: 480px) {
+    main h1 {
+      font-size: 2rem;
+      max-width: 90%;
+    }
+    main p {
+      font-size: 1rem;
+      max-width: 90%;
+    }
+    main button {
+      width: 100%;
+      max-width: 300px;
+      padding: 1rem 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  Matheus Melo
+</header>
+
+<main>
+  <h1>Transforme suas ideias em projetos incríveis</h1>
+  <p>Desenvolvo sites e dashboards com design moderno, limpo e totalmente responsivo para você ou sua empresa.</p>
+  <button>Comece agora</button>
+</main>
+
+<footer>
+  &copy; 2025 Matheus Melo. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
